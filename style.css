@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: black;
+    color: white;
+    background-color: #53afd3;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%233f96b1' fill-opacity='0.62' fill-rule='evenodd'/%3E%3C/svg%3E");
+    font-size: 16px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.conteiner {
+    width: 90%;
+    margin: auto;
+}
+
+/* Navegation */
+.nav-main {
+    font-size: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 20px 0;
+}
+
+.nav-brand {
+    border-radius: 10px;
+    width: 50px;
+}
+
+/*NAV LEFT*/
+.nav-main ul {
+    display: flex;
+}
+
+.nav-main ul li {
+    padding: 10px;
+}
+
+.nav-main ul li a {
+    padding: 3px;
+}
+
+.nav-main ul li a:hover {
+    border-bottom: 2px solid white;
+}
+
+.nav-main ul.nav-menu {
+    flex: 1;
+    margin-left: 20px;
+}
+
+/* SHOWCASE */
+
+hr {
+    margin: 10px 0;
+}
+
+.showcase {
+    width: 100%;
+    height: 550px;
+    background: url("./img/banner1.png") no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    padding: 50px;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    color: #ffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+}
+
+.btn {
+    cursor: pointer;
+    display: inline-block;
+    border: 0;
+    font-weight: bold;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    font-size: 15px;
+    border: 1px solid white;
+}
+
+.btn:hover {
+    opacity: 0.7;
+}
+
+.showcase h2,
+.showcase p {
+    margin-bottom: 10px;
+}
+
+.showcase .btn {
+    margin-top: 20px;
+}
+
+/* New Cards */
+
+.news-cards {
+    display: flex;               /* Cambiamos grid por flex */
+    flex-direction: row;         /* Las pone una al lado de la otra */
+    justify-content: center;      /* Las centra horizontalmente */
+    align-items: flex-start;     /* Las alinea por la parte de arriba */
+    flex-wrap: wrap;            /* Si la pantalla es pequeña, se acomodan solas */
+    gap: 25px;                   /* Mantiene el espacio entre ellas */
+    margin: 20px auto;           /* Margen arriba/abajo y centra el contenedor */
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.news-cards > div {             /* Esto afecta a cada tarjeta individual */
+    width: 285px;                /* Mantenemos el ancho que ya tenías */
+}
+
+.news-cards img {
+    border-radius: 10px;
+    width: 100%;                 /* Que ocupe el ancho de la tarjeta */
+    height: 285px;               /* Mantenemos tu medida cuadrada */
+    object-fit: cover;           /* Evita que la imagen se estire feo */
+}
+
+.news-cards h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.news-cards a {
+    padding: 10px 0;
+    color: #f2f2f2;
+    text-transform: uppercase;
+    display: inline-block;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.news-cards a:hover {
+    text-decoration: underline;
+}
+
+/* CARDS BANNER - ONE */
+
+.cards-banner-one {
+    border-radius: 10px;
+    width: 100%;
+    height: 350px;
+    background: url(img/banner2.png) no-repeat center center/cover;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+}
+
+.cards-banner-one .content {
+    width: 45%;
+    padding: 0 0 0 40px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.cards-banner-one h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.cards-banner-one p {
+    margin: 0 0 25px 0;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.cards-banner-one .btn {
+    display: inline-block;
+    background: white;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0, 242, 255, 0.3);
+}
+
+.cards-banner-one .btn:hover {
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.6);
+}
+/* SOCIAL */
+
+.social {
+    margin: 50px;
+}
+
+.social p {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.links a {
+    margin: 0 30px;
+}
+
+.links a i {
+    font-size: 3rem;
+}
+
+.footer {
+    background: #2f3640;
+    color: #616161;
+    font-size: 12px;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 1rem;
+    padding-bottom: 20px;
+}
